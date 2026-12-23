@@ -1,3 +1,6 @@
 {
-    "assetId": "44392315-3e8c-41e8-8f47-4fd07c68ad49"
+    "assetId": "44392315-3e8c-41e8-8f47-4fd07c68ad49",
+    "settings": {
+        "compression": "none"
+    }
 }
